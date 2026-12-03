@@ -1,5 +1,7 @@
 # CyberProof
 
+[![Tests](https://github.com/solve-error404/cyberproof/actions/workflows/tests.yml/badge.svg)](https://github.com/solve-error404/cyberproof/actions/workflows/tests.yml)
+
 **Evidence-Based Security Intelligence**  
 Building security. Solving problems.  
 Created by **Error_404** — GitHub: **solve-error404**.
