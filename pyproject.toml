@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Evidence-based, scope-limited security header auditor"
 requires-python = ">=3.10"
 license = {text = "All Rights Reserved"}
-authors = [{name = "Error_404", email = ""}]
+authors = [{name = "Error_404"}]
 
 [project.scripts]
 cyberproof = "cyberproof.cli:main"
